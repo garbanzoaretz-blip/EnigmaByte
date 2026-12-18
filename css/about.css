@@ -1,0 +1,148 @@
+/* ===== GENERAL PAGE ===== */
+
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Courier Prime',monospace;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+     background-color: #050805;
+    background-image: url(/photo/matrix.gif);
+}
+
+.midall {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/* =====  BANNER   ===== */
+.banner {
+    text-align: center;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+    border-radius: 4px;
+    border: 1px solid #28e428;
+    justify-content: space-between;
+    justify-content: baseline;
+    background-color: #0a0f0a;
+    color: #00ff41;
+    background-image: repeating-linear-gradient(to bottom, transparent 2px, transparent 8px, rgba(0, 255, 65, 0.035)   9px);
+}
+.banner h1{
+    margin: 0;
+    font-size: 26px;
+}
+.banner p{
+    text-align: left;
+/* ===== NAVIGATION ===== */
+}
+.navbar{
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #28e428;
+    background-color: #0e130e;
+    background-image: repeating-linear-gradient(to bottom, transparent 2px, transparent 8px, rgba(0, 255, 65, 0.035)   9px);
+    text-align: center;    
+    gap: 20px; 
+}
+.navbar nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+  
+.navbar a{
+    text-decoration: none;
+    font-size: 16px;
+    color: #00ff41;
+}
+.navbar a:hover {
+    color: white;
+    text-shadow: 0 0 8px #00ff41;
+}
+
+/* ===== CONTENT ===== */
+.content{
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #28e428;
+    background-color: #0e130e;
+    background-image: repeating-linear-gradient(to bottom, transparent 2px, transparent 8px, rgba(0, 255, 65, 0.035)   9px);
+    color: #00ff41;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+.content p{
+    color: #b3ffbf;
+    line-height: 1.6;
+}
+.content:hover{
+     transform: translateY(-5px);
+    border-color: #00ff41;
+    box-shadow: 0 0 12px rgba(0, 255, 65, 0.35);
+}
+/* ===== MISSION AND VISION ===== */
+.missiongrid{
+    margin-top: 15px;
+    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #0e130e;
+    margin: 15px 0;
+
+}
+.missioncard{
+    border: 1px solid #28e428;
+    background-color: #0e130e;
+    color: #00ff41;
+    border-radius: 12px;
+    padding: 20px;
+    background-image: repeating-linear-gradient(to bottom, transparent 2px, transparent 8px, rgba(0, 255, 65, 0.035)   9px); 
+     
+}
+.missioncard h3{
+    text-align: center;
+}
+.missiongrid :hover{
+     transform: translateY(-5px);
+    border-color: #00ff41;
+    box-shadow: 0 0 12px rgba(0, 255, 65, 0.35);
+    transition: 0.03s;
+}
+/* ===== FOOTER ===== */
+.footer{
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #28e428;
+    background-color: #0e130e;
+     background-image: repeating-linear-gradient(to bottom, transparent 2px, transparent 8px, rgba(0, 255, 65, 0.035)   9px);
+    color: #00ff41;
+    text-align: center;
+    justify-content: center;
+    border-radius: 12px;
+    margin-top: 15px;
+    }
+.footer a{
+    text-decoration: none;
+    color: #00ff41;
+}
+.footer a:hover {
+    color: white;
+}
+/* ===== MISC===== */
+.blockqoutes{
+    padding: 20px;
+    background-color: rgba(0, 20, 5, 0.85);
+    border-left: solid #00ff41;
+    margin: 20px;
+    font-family: 'Courier Prime',monospace;
+    color:  #b3ffbf;;
+}
